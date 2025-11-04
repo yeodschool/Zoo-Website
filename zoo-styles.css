@@ -1,0 +1,152 @@
+body{
+    background-color: #e3cca1;
+    font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+    color: #4d331e;
+}
+
+#container{
+    width: 850px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-right: solid 2px #52331c;
+    border-left: solid 2px #52331c;
+}
+
+/*text tag styles*/
+h1{
+    font-family: "Arial Black", Gadget, sans-serif;
+    color: #4d331e;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+h2{
+    font-weight: normal;
+    margin-top: 0px;
+    font-size: 26px;
+}
+
+h3{
+    font-weight: bold;
+    margin-top: 0px;
+    font-size: 24px;
+    color: #4d331e;
+}
+
+p{
+    font-size: 16px;
+    color:#4d331e;
+    padding: 0px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+/*menu styles*/
+#menu{
+    width: 170px;
+    float: left;
+    background-color: #eeeeee;
+    margin: 2px;
+    padding: 2px;
+    border: solid 1px #cccccc;
+    margin-right: 5px;
+}
+
+#menu ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 5px;
+}
+
+#menu li{
+    background-color: #e8cc9f;
+    border: 1px solid #4d331e;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 2px;
+}
+
+#menu a:link, #menu a:visited{
+    color: #004cff;
+    font-weight:bold;
+    text-decoration: none;
+}
+
+#menu a:hover, #menu a:active{
+    color: #3b01c5;
+    text-decoration: underline;
+}
+
+/*main section*/
+#main{
+    margin-left: 190px;
+}
+
+#main h3{
+    color:#4d331e;
+    margin-top: 20px;
+    margin-bottom: 3px;
+    font-size: 24px;
+}
+
+#main p{
+    font-size: 16px;
+    margin-top: 6px;
+    margin-bottom: 6;
+}
+
+#main a:link, #main a:visited{
+    color: #900000;
+    text-decoration: underline;
+}
+
+#main a:hover, #main a:active{
+    color: #0030c0;
+}
+
+/*footer styles*/
+#footer{
+    background-color: #4d331e;
+    margin-top: 20px;
+    clear: both; /*makes footer always sit underneath menu and image*/
+}
+
+#footer p{
+    font-size: 14px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 0px;
+    color: #ffffff;
+    text-align: center;
+
+}
+
+#footer a:link, #footer a:visited{
+    color: #e8cc9f;
+    text-decoration: underline;
+}
+
+#footer a:hover, #footer a:active{
+    color: #000000;
+}
+
+/*link styles*/
+a:link, a:visited{
+    color: #004cff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover, a:active{
+    color: #3b01c5;
+    text-decoration: underline;
+}
+
+/*class styles*/
+.rightfloat{
+    border: 2px solid #060;
+    margin: 8px;
+    float: right;
+}
